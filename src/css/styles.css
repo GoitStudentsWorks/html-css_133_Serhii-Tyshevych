@@ -1,18 +1,19 @@
-/**
-  |============================
-  | include css partials with
-  | default @import url()
-  |============================
-*/
-/* Common styles */
-@import url('./reset.css');
-@import url('./base.css');
-@import url('./container.css');
-@import url('./animations.css');
+/* Base styles */
+@import url('./base/fonts.css');
+@import url('./base/reset.css');
+@import url('./base/common.css');
+@import url('./base/container.css');
+@import url('./base/section.css');
+@import url('./base/button.css');
 
-/* Sections style */
-@import url('./header.css');
-@import url('./vite-promo.css');
-@import url('./badges.css');
-@import url('./back-link.css');
-@import url('./footer.css');
+/* Layout style */
+@import url('./layout/header.css');
+@import url('./layout/hero.css');
+@import url('./layout/manifesto.css');
+@import url('./layout/the-process.css');
+@import url('./layout/our-works.css');
+@import url('./layout/our-principles.css');
+@import url('./layout/materials.css');
+@import url('./layout/testimonials.css');
+@import url('./layout/contacts-form.css');
+@import url('./layout/footer.css');

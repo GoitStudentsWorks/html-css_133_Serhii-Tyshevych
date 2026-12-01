@@ -1,21 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanilla App Template</title>
+    <title>Stitch</title>
+
+    <!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--Normalize styles-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+    />
+
+    <!--Custom styles-->
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
+
   <body>
-    <load src="./partials/header.html" icon-path="img/sprite.svg#logo" />
+    <!-- This is Header section-->
+    <load src="./partials/header.html" />
 
     <main>
-      <!-- Loads the specified .html file -->
-      <load src="./partials/vite-promo.html" />
-      <load src="./partials/badges.html" />
+      <!-- This is Hero section-->
+      <load src="./partials/hero.html" />
+      <!-- This is Manifesto section-->
+      <load src="./partials/manifesto.html" />
+      <!-- This is The-process section-->
+      <load src="./partials/the-process.html" />
+      <!-- This is Our-works section-->
+      <load src="./partials/our-works.html" />
+      <!-- This is Our-principles section-->
+      <load src="./partials/our-principles.html" />
+      <!-- This is Materials section-->
+      <load src="./partials/materials.html" />
+      <!-- This is Testimonials section-->
+      <load src="./partials/testimonials.html" />
+      <!-- This is Contacts-form section-->
+      <load src="./partials/contacts-form.html" />
     </main>
 
+    <!-- This is Footer section-->
     <load src="./partials/footer.html" />
 
     <script type="module" src="./main.js"></script>
