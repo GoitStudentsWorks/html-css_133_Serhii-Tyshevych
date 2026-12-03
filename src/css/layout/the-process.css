@@ -1,0 +1,91 @@
+.the-process-title {
+  margin-bottom: 32px;
+  text-align: left;
+}
+.the-process-subtitle {
+  margin-bottom: 16px;
+
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.4;
+}
+.the-process-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  counter-reset: process-step;
+}
+
+.the-process-item {
+  display: flex;
+  gap: 24px;
+  counter-increment: process-step;
+}
+.the-process-text {
+  max-width: 457px;
+}
+.the-process-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 24px;
+  gap: 16px;
+}
+
+.the-process-marker::before {
+  content: counter(process-step);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #000;
+}
+
+.the-process-item:not(:last-child) .the-process-marker::after {
+  content: '';
+  width: 2px;
+  height: 222px;
+  flex-shrink: 0;
+  background-color: #000;
+}
+
+@media (min-width: 768px) {
+  .section-the-process > .container {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .section-the-process .the-process-title {
+    flex: 0 0 152px;
+    margin-bottom: 0;
+  }
+
+  .the-process-list {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .the-process-item:not(:last-child) .the-process-marker::after {
+    height: 120px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .section-the-process .the-process-title {
+    flex-basis: 416px;
+    font-size: 48px;
+  }
+
+  .the-process-item {
+    gap: 40px;
+  }
+
+  .the-process-wrapper {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .the-process-text {
+    max-width: none;
+  }
+}
