@@ -16,11 +16,6 @@
 
 /* Tablet */
 @media screen and (min-width: 768px) {
-  .section {
-    padding-top: 64px;
-    padding-bottom: 64px;
-  }
-
   .section-title {
     max-width: none;
   }
