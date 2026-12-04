@@ -4,7 +4,6 @@
   align-items: center;
   padding: 0 64px;
   width: 1440px;
-  height: 72px;
   background: var(--color-scheme-1-background);
 }
 
@@ -69,124 +68,8 @@
   border: 1px solid var(--color-neutral-darkest);
   padding: 8px;
   width: 40px;
-  height: 40px;
 }
 
 .header-btn-burger-icon {
   color: var(--color-neutral-darkest);
-}
-
-/* <!-- Mobile menu --> */
-.mobile-menu {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: var(--color-scheme-1-background);
-
-  transform: translateX(100%);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-
-  transition: 300ms ease-out;
-  transition-property: transform;
-}
-
-.mobile-menu.is-open {
-  transform: translateX(0);
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-}
-
-.mobile-menu-container {
-  display: flex;
-  flex-direction: column;
-  padding: 0 20px;
-  height: 100%;
-}
-
-.mobile-menu-header {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 5px 20px 0;
-  margin-bottom: 15px;
-  /* flex-direction: column; */
-}
-
-.mobile-menu-btn {
-  /* position: absolute; */
-  margin-left: auto;
-
-  border: 1px solid var(--color-neutral-darkest);
-  padding: 11px 0;
-  width: 40px;
-}
-
-.mobile-menu-btn-icon {
-  fill: var(--color-neutral-darkest);
-  stroke-width: 1px;
-  stroke: var(--color-scheme-1-text);
-}
-
-.column {
-  display: flex;
-  align-items: stretch;
-  flex-direction: column;
-  gap: 32px;
-}
-
-.mobile-menu-nav-list {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  border: none;
-  gap: 16px;
-}
-
-.mobile-menu-nav-link {
-  display: block;
-  align-items: center;
-
-  font-family: var(--font-family);
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 150%;
-  color: var(--color-scheme-1-text);
-
-  padding: 12px 0;
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.header-actions {
-  width: 100%;
-}
-
-.mobile-menu-btn-creation {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-
-  /* border: 1px solid var(--color-neutral-darkest); */
-  padding: 12px 24px;
-  width: 100%;
-  height: 48px;
-
-  /* background-color: var(--color-neutral-darkest); */
-  border: 1px solid var(--color-neutral-darkest);
-  /* padding: 20px 0; */
-
-  font-family: var(--font-family);
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 150%;
-  color: var(--color-white);
-
-  padding: 12px 0;
 }

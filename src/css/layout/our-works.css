@@ -1,0 +1,42 @@
+.our-works-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.our-works-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .our-works-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.our-works-title {
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.our-works-description {
+  max-width: 768px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+@media (min-width: 1440px) {
+  .our-works-title {
+    margin-bottom: 24px;
+    font-size: 48px;
+  }
+
+  .our-works-description {
+    margin-bottom: 40px;
+    font-size: 18px;
+  }
+}
