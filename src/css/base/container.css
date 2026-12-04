@@ -1,9 +1,9 @@
 /* Mobile */
 .container {
-  width: 100%;
   max-width: 375px;
-  margin-inline: auto;
-  padding-inline: 20px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 /* Tablet */
