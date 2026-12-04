@@ -1,0 +1,74 @@
+<section class="section section-contacts-form" id="contacts-form">
+  <div class="container">
+    <div class="contacts-form-content">
+      <h2 class="section-title contacts-form-title">
+        Bring Your Vision to Life
+      </h2>
+      <p class="contacts-form-text">
+        You're in the right place. Share your thoughts with us, and we'll
+        collaborate to make your concept a reality.
+      </p>
+
+      <form class="contacts-form-form" name="contacts-form">
+        <div class="contacts-form-field">
+          <label class="contacts-form-label" for="user-name">Name*</label>
+          <input
+            class="contacts-form-input"
+            type="text"
+            id="user-name"
+            name="user-name"
+            placeholder="Your name"
+            minlength="5"
+            maxlength="64"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="contacts-form-field">
+          <label class="contacts-form-label" for="user-email">Email*</label>
+          <input
+            class="contacts-form-input"
+            type="email"
+            id="user-email"
+            name="user-email"
+            placeholder="Your email"
+            pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="contacts-form-field">
+          <label class="contacts-form-label" for="user-comment">
+            Describe Your Vision
+          </label>
+          <textarea
+            class="contacts-form-input contacts-form-textarea"
+            id="user-comment"
+            name="user-comment"
+            placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
+            maxlength="500"
+          ></textarea>
+        </div>
+
+        <button class="contacts-form-btn" type="submit">
+          Start the Conversation
+        </button>
+      </form>
+    </div>
+
+    <img
+      class="contacts-form-img"
+      src="./img/contacts-form/contacts.jpg"
+      srcset="
+        ./img/contacts-form/contacts.jpg    1x,
+        ./img/contacts-form/contacts@2x.jpg 2x
+      "
+      alt="Sketchbook with clothing designs, fabric samples and a measuring tape on a wooden table"
+      width="616"
+      height="734"
+      loading="lazy"
+    />
+  </div>
+</section>
