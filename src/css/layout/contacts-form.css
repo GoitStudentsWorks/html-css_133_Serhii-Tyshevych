@@ -53,7 +53,7 @@
 }
 
 .contacts-form-input:focus {
-  border-color: #b3b3b3;
+  border-color: #aaa;
 }
 
 .contacts-form-input:not(:placeholder-shown):valid {
@@ -61,18 +61,18 @@
 }
 
 .contacts-form-input:not(:placeholder-shown):invalid {
-  border-color: #e00000;
-  color: #e00000;
+  border-color: #c40000;
+  color: #c40000;
 }
 
 .contacts-form-error {
   position: absolute;
   top: 100%;
   left: 0;
-  margin-top: 4px;
+  margin-top: 8px;
   font-size: 12px;
-  line-height: 1.33;
-  color: #e00000;
+  line-height: 1.5;
+  color: #c40000;
   visibility: hidden;
 }
 
@@ -107,8 +107,8 @@
 }
 
 .contacts-form-btn:active {
-  color: #fff;
-  background-color: #404040;
+  color: #000;
+  background-color: #aaa;
 }
 
 .contacts-form-img {
@@ -145,5 +145,13 @@
 
   .contacts-form-title {
     font-size: 48px;
+  }
+
+  .contacts-form-text {
+    font-size: 18px;
+  }
+
+  .contacts-form-img {
+    height: 734px;
   }
 }
