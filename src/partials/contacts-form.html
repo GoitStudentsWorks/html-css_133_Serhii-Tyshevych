@@ -35,8 +35,12 @@
             placeholder="Your email"
             pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
             autocomplete="email"
+            aria-describedby="user-email-error"
             required
           />
+          <span class="contacts-form-error" id="user-email-error">
+            Please enter a valid email
+          </span>
         </div>
 
         <div class="contacts-form-field">
@@ -52,7 +56,7 @@
           ></textarea>
         </div>
 
-        <button class="contacts-form-btn" type="submit">
+        <button class="btn contacts-form-btn" type="submit">
           Start the Conversation
         </button>
       </form>
