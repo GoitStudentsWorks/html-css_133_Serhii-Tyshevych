@@ -21,13 +21,15 @@
   gap: 24px;
 }
 
-.footer-text-link {
-  display: block;
-  margin-top: 40px;
+.footer-bottom {
+  margin: 40px 0 0;
   padding-top: 32px;
   border-top: 1px solid #000;
   text-align: center;
+}
 
+.footer-text-link {
+  display: inline;
   font-size: 14px;
 }
 
@@ -36,7 +38,7 @@
     flex-direction: row;
     justify-content: center;
   }
-  .footer-text-link {
+  .footer-bottom {
     margin-top: 80px;
   }
 }
