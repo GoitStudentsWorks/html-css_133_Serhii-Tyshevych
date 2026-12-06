@@ -10,3 +10,27 @@ body {
   font-weight: 500;
   line-height: 1.4;
 }
+
+:where(.header-nav-link, .mobile-menu-nav-link, .footer-nav-link) {
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  padding-inline: 4px;
+}
+
+:where(.header-nav-link, .mobile-menu-nav-link, .footer-nav-link):where(
+    :hover,
+    :focus-visible
+  ) {
+  border-color: #000;
+}
+
+:where(.header-nav-link, .mobile-menu-nav-link, .footer-nav-link):active {
+  border-color: #000;
+  background-color: #eee;
+}
+
+:where(.header-nav-link, .mobile-menu-nav-link, .footer-nav-link)[aria-disabled='true'],
+:where(.header-nav-link, .mobile-menu-nav-link, .footer-nav-link).is-disabled {
+  border-color: transparent;
+  opacity: 0.3;
+}
