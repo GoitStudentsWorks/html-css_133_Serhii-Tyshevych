@@ -95,9 +95,6 @@
   color: #fff;
   background-color: #000;
   cursor: pointer;
-  transition:
-    color 250ms ease,
-    background-color 250ms ease;
 }
 
 .contacts-form-btn:hover,
@@ -129,7 +126,7 @@
 @media screen and (min-width: 1440px) {
   .section-contacts-form .container {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 80px;
   }
 
