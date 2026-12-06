@@ -1,75 +1,74 @@
 .header-container {
   display: flex;
-  justify-content: center;
   align-items: center;
-  padding: 0 64px;
-  width: 1440px;
-  background: var(--color-scheme-1-background);
+  height: 72px;
+  gap: 16px;
 }
 
-.logo-container {
+.header-logo {
   display: flex;
   align-items: center;
-  padding: 5.5px 0;
+  gap: 4px;
+}
+
+.header-logo .logo {
+  font-size: 31px;
+}
+
+.header-logo {
   margin-right: auto;
 }
 
-.logo-container-icon {
-  color: var(--color-scheme-1-text);
-  background-color: var(--color-neutral-lightest);
-}
-
-.logo {
-  font-family: var(--font-family);
-  font-weight: 500;
-  font-size: 31px;
-  line-height: 140%;
-  color: var(--color-scheme-1-text);
-}
-
-.header-nav-list {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: row;
-  gap: 32px;
-}
-
-.header-nav-link {
-  display: block;
-
-  font-family: var(--font-family);
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 150%;
-  color: var(--color-scheme-1-text);
-
-  padding: 8px 0;
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.header-actions {
-  border: 1px solid var(--color-neutral-darkest);
-  padding: 8px 20px;
-  /* width: 175px; */
-  background: var(--color-neutral-darkest);
+.header-nav,
+.header-btn-creation {
+  display: none;
 }
 
 .header-btn-creation {
-  font-family: var(--font-family);
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 150%;
-  color: var(--color-white);
+  padding: 8px 20px;
+  background-color: #000;
+  color: #fff;
+  white-space: nowrap;
 }
 
 .header-btn-burger {
-  border: 1px solid var(--color-neutral-darkest);
-  padding: 8px;
+  display: grid;
+  place-items: center;
   width: 40px;
+  height: 40px;
+  padding: 0;
+  background-color: #fff;
+  color: #000;
 }
 
-.header-btn-burger-icon {
-  color: var(--color-neutral-darkest);
+@media (min-width: 768px) {
+  .header-btn-creation {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1440px) {
+  .header-container {
+    gap: 32px;
+  }
+
+  .header-nav {
+    display: block;
+  }
+
+  .header-nav-list {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .header-nav-link {
+    white-space: nowrap;
+  }
+
+  .header-btn-burger {
+    display: none;
+  }
 }

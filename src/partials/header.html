@@ -1,11 +1,16 @@
-<section class="header section" id="header">
+<section class="header" id="header">
   <div class="header-container container">
-    <div class="logo-container">
-      <svg class="logo-container-icon" width="36" height="33">
-        <use href="/img/sprite.svg#stitch"></use>
+    <a class="header-logo" href="./index.html">
+      <svg
+        class="logo-container-icon"
+        width="35"
+        height="32"
+        aria-hidden="true"
+      >
+        <use href="./img/sprite.svg#logo"></use>
       </svg>
-      <a href="/index.html" class="logo">Stitch</a>
-    </div>
+      <span class="logo">Stitch</span>
+    </a>
     <nav class="header-nav">
       <ul class="header-nav-list">
         <li class="header-nav-item">
@@ -26,16 +31,27 @@
         <li class="header-nav-item">
           <a href="#testimonials" class="header-nav-link">Testimonials</a>
         </li>
-        <div class="header-actions">
-          <button class="header-btn-creation" type="button">
-            Start Your Creation
-          </button>
-        </div>
       </ul>
     </nav>
-    <button class="header-btn-burger" type="button">
-      <svg class="header-btn-burger-icon" width="19" height="13">
-        <use href="/img/sprite.svg#menu"></use>
+
+    <a class="header-btn-creation btn" href="#contacts-form">
+      Start Your Creation
+    </a>
+
+    <button
+      class="header-btn-burger btn btn-outline"
+      type="button"
+      aria-label="Open menu"
+      aria-controls="mobile-menu"
+      aria-expanded="false"
+    >
+      <svg
+        class="header-btn-burger-icon"
+        width="24"
+        height="24"
+        aria-hidden="true"
+      >
+        <use href="/img/sprite.svg#burger"></use>
       </svg>
     </button>
   </div>
