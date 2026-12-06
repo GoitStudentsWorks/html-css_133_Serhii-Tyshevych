@@ -1,0 +1,28 @@
+.btn {
+  border: 1px solid #000;
+}
+
+.btn:not(:disabled):is(:hover, :focus-visible) {
+  background-color: var(--btn-hover-bg, #fff);
+  color: var(--btn-hover-color, #000);
+}
+
+.btn:not(:disabled):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.btn:not(:disabled):active {
+  background-color: var(--btn-active-bg, #aaa);
+  color: var(--btn-active-color, #000);
+}
+
+.btn:disabled {
+  border: 1px solid #000;
+}
+.btn-outline {
+  --btn-hover-bg: #000;
+  --btn-hover-color: #fff;
+  --btn-active-bg: #444;
+  --btn-active-color: #fff;
+}
