@@ -4,12 +4,13 @@
   inset: 0;
   z-index: 100;
   overflow-y: auto;
-  background-color: #fff;
-}
+  background-color: #fff;}
+
 .mobile-menu .logo {
   font-size: 31px;
   line-height: 1.4;
 }
+
 .mobile-menu.is-open {
   display: block;
 }
@@ -83,8 +84,7 @@
     grid-template-areas:
       'logo cta close'
       'nav  nav nav';
-    grid-template-rows: 72px auto;
-  }
+    grid-template-rows: 72px auto;}
 
   .mobile-menu-btn-creation {
     width: 175px;
@@ -92,10 +92,10 @@
     margin-top: 0;
     padding: 0;
   }
-}
+
 
 @media (min-width: 1440px) {
   .mobile-menu {
-    display: none !important;
+    display: none;
   }
 }
