@@ -26,7 +26,7 @@
   align-content: start;
   grid-template-rows: 72px auto auto;
   column-gap: 16px;
-  padding: 0 20px 20px;
+  padding-bottom: 20px;
 }
 
 .logo-header {
@@ -34,6 +34,7 @@
   display: flex;
   align-items: center;
   gap: 4px;
+  margin-right: auto;
 }
 
 .mobile-menu-btn {
@@ -83,9 +84,7 @@
     grid-template-areas:
       'logo cta close'
       'nav  nav nav';
-    grid-template-rows: 72px auto;
-    padding-inline: 32px;
-  }}
+    grid-template-rows: 72px auto;}
 
   .mobile-menu-btn-creation {
     width: 175px;

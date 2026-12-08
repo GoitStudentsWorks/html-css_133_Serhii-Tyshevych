@@ -3,7 +3,7 @@
   align-items: center;
   justify-content: center;
   gap: 5px;
-  padding-bottom: 32px;
+  margin-bottom: 32px;
 }
 .footer-logo .logo {
   font-size: 37px;
@@ -14,10 +14,13 @@
   align-items: center;
   gap: 32px;
 }
+.footer-nav-link {
+  padding: 8px 0;
+}
 .footer-socials {
   display: flex;
   justify-content: center;
-  padding-top: 32px;
+  margin-top: 32px;
   gap: 24px;
 }
 
@@ -49,11 +52,11 @@
     justify-content: space-between;
   }
   .footer-logo {
-    padding-bottom: 0;
+    margin-bottom: 0;
   }
 
   .footer-socials {
-    padding-top: 0;
+    margin-bottom: 0;
   }
   .footer-logo .logo {
     font-size: 20px;
